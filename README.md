@@ -1,6 +1,6 @@
 # Brighter-bits' Everybody Codes
 
-My collection of solutions to the I very much enjoy programming puzzles, but if they don't have whimsy, then I'm not doing them (I'm looking at you Leetcode).
+My collection of python solutions to the Everybody Codes Quests. If you can't tell, I very much enjoy programming puzzles; but if they don't have whimsy then I'm not doing them (I'm looking at you Leetcode).
 
 [Everybody Codes](https://everybody.codes/) is a website containing some programming puzzles (similar to Advent of Code). It's set inside a High Fantasy world, and calls each puzzle a Quest. Each Quest contains three parts, with different inputs for each part.
 
